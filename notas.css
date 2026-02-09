@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  padding: 40px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.error {
+  text-align: center;
+  color: #c583b0;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.hidden {
+  display: none;
+}
+
+.form-container {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+input {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #e1c5df;
+  color: #b770c7;
+}
+
+input::placeholder {
+  color: #b770c7;
+}
+
+#addButton {
+  padding: 10px 26px;
+  border-radius: 25px;
+  border: none;
+  background: #e1c5df;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 6px 3px rgba(132, 46, 146, 0.20);
+}
+
+
+.columns {
+  display: flex;
+  justify-content: center;
+}
+
+.column {
+  background: #e1c5df;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 25px;
+  padding: 20px;
+  box-shadow: 0 20px 15px rgba(132, 46, 146, 0.20);
+}
+
+.column h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* NOTAS */
+.note {
+  background: #fcf0cb;
+  border-radius: 20px;
+  padding: 16px 40px;
+  margin-bottom: 12px;
+  position: relative;
+  box-shadow: 0 10px 10px rgba(132, 46, 146, 0.20);
+  transition: all 0.3s ease;
+}
+
+.note.importante {
+  background: #f3afaf;
+}
+
+.note-text {
+  font-size: 16px;
+}
+
+.important-btn {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
